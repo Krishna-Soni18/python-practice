@@ -1,6 +1,6 @@
 # 🐍 Python Practice
 
-A collection of beginner-to-intermediate Python programs I wrote while learning: algorithms, console apps, GUI apps, turtle art, and small data projects.
+A collection of Python programs and projects I have practiced and developed while learning Python.
 
 ## 📁 Structure
 
