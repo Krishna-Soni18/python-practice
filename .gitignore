@@ -1,0 +1,7 @@
+*.db
+*.csv
+*.json
+student_result.txt
+my_qrcode.png
+__pycache__/
+.vscode/
