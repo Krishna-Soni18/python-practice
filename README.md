@@ -13,6 +13,16 @@ A collection of Python programs and projects I have practiced and developed whil
 | `Data-Project/` | Pandas basics, Weather ETL pipeline (API + SQLite), E-commerce SQL pipeline, Library system, Student management (SQLite) |
 | `utilities/` | Live clock, QR code generator, Chat (socket server/client) |
 
+## 📸 Screenshots
+
+| Calculator | Calendar | Shivaji Maharaj Animation |
+|---|---|---|
+| ![Calculator](screenshots/calculator.png) | ![Calendar](screenshots/calendar.png) | ![Shivaji](screenshots/shivaji.png) |
+
+| Weather Pipeline | Python Logo | Rainbow |
+|---|---|---|
+| ![Weather](screenshots/weather.png) | ![Logo](screenshots/python_logo.png) | ![Rainbow](screenshots/rainbow.png) |
+
 ## ▶️ How to run
 
 1. Install Python 3.9 or newer.
