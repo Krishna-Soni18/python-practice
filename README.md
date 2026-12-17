@@ -17,11 +17,11 @@ A collection of Python programs and projects I have practiced and developed whil
 
 | Calculator | Calendar | Shivaji Maharaj Animation |
 |---|---|---|
-| ![Calculator](Screenshots/calculator.png) | ![Calendar](Screenshots/calendar.png) | ![Shivaji](Screenshots/shivaji.png) |
+| ![Calculator](Screenshot/calculator.png) | ![Calendar](Screenshot/calendar.png) | ![Shivaji](Screenshot/shivaji.png) |
 
 | Weather Pipeline | Python Logo | Rainbow |
 |---|---|---|
-| ![Weather](Screenshots/weather.png) | ![Logo](Screenshots/python_logo.png) | ![Rainbow](Screenshots/rainbow.png) |
+| ![Weather](Screenshot/weather.png) | ![Logo](Screenshot/python_logo.png) | ![Rainbow](Screenshot/rainbow.png) |
 
 ## ▶️ How to run
 
