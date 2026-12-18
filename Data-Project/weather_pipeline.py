@@ -26,17 +26,21 @@ def extract_weather_data():
             "current": "temperature_2m,wind_speed_10m"
         }
         try:
-    response = requests.get(api_url, params=params, timeout=10)
-    response.raise_for_status()
-    data = response.json()["current"]
+            response = requests.get(api_url, params=params, timeout=10)
+            response.raise_for_status()
+            data = response.json()["current"]
 
-except requests.exceptions.RequestException as e:
-    print(f"Error fetching weather for {city}: {e}")
-    continue
+            if data.get("temperature_2m") is None or data.get("wind_speed_10m") is None:
+                print(f"Missing weather data for {city}")
+                continue
+        
+        except requests.exceptions.RequestException as e:
+            print(f"Error fetching weather for {city}: {e}")
+            continue
 
-except (KeyError, ValueError) as e:
-    print(f"Invalid API response for {city}: {e}")
-    continue
+        except (KeyError, ValueError) as e:
+            print(f"Invalid API response for {city}: {e}")
+            continue
         raw_records.append({
             "city": city,
             "temperature_c": data["temperature_2m"],
