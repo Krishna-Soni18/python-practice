@@ -37,6 +37,17 @@ A collection of Python programs and projects I have practiced and developed whil
 
 > The Shivaji Maharaj animation needs its image file in the same folder.
 > `chat.py`: run it twice, once as server (`s`) and once or more as client (`c`).
+>
+ ## 🌦️ Weather ETL Pipeline
+
+- Extracts live weather data for 4 Indian cities using Open-Meteo API.
+- Handles API errors using try-except.
+- Validates missing weather data.
+- Stores raw data in SQLite.
+- Transforms data using SQL.
+- Converts temperature from Celsius to Fahrenheit.
+- Categorizes weather as Hot, Pleasant, or Cool.
+- Generates a clean report for Data Analysis.
 
 ## 🛠️ Skills practiced
 
